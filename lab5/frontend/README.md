@@ -17,3 +17,6 @@ steps
   4. component can be called as html tags 
     eg <app/> <book/>,<user/> <product/> <productlist/>
    5. must be closed during rendering  
+   # uSE STATE 
+   it is the function of react 
+   state means update on oage of anything .like validation error ,variable values ,it return 2 things  --a varable --function 
