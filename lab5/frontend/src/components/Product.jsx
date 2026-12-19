@@ -35,4 +35,4 @@ const Product = ({ title, thumbnail, price, rating, description }) => {
   );
 };
 
-export default Product;
+export default Products;

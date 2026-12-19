@@ -8,14 +8,16 @@ const filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(filename);
 
 app.get("/", (req, res) => {
-    res.sendFile(path.join(dirname, "pages", "product.html"));
+  res.sendFile(path.join(dirname, "pages", "product.html"));
 });
 
 app.get("/contact", (req, res) => {
-    res.send
-}
+  res.sendFile(path.join(dirname, "pages", "contact.html"));
+});
 
+//this route must be last 👇
+app.use((req, res) => {
+  res.status(404).send("<h1>Page not found");
+});
 
-
-
-app.listen(4444, () => console.log("prg2 is running on port 4444"));
+app.listen(4444, () => console.log("prg2 is running at 4444"));

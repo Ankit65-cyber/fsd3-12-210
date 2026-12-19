@@ -3,661 +3,364 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Samsung Galaxy A35 5G</title>
+    <title>MacBook Pro</title>
 
     <style>
       * {
         margin: 0;
         padding: 0;
         box-sizing: border-box;
-        font-family: Arial, sans-serif;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      html {
+        scroll-behavior: smooth;
       }
 
       body {
-        background: #f5f5f5;
-        color: #111;
-      }
-
-      /* NAVBAR */
-
-      nav {
-        height: 70px;
         background: #000;
-        color: white;
-
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-
-        padding: 0 8%;
+        color: #fff;
+        line-height: 1.6;
       }
 
-      .logo {
-        font-size: 25px;
-        font-weight: bold;
-        letter-spacing: 2px;
+      /* Navbar */
+      nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.8);
+        backdrop-filter: blur(12px);
+        padding: 15px 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 1000;
+      }
+
+      nav .logo {
+        font-size: 1.3rem;
+        font-weight: 600;
       }
 
       nav ul {
         display: flex;
         list-style: none;
-        gap: 35px;
-      }
-
-      nav ul li a {
-        color: white;
-        text-decoration: none;
-        font-size: 15px;
-      }
-
-      nav ul li a:hover {
-        color: #aaa;
-      }
-
-      .buy-nav {
-        background: white;
-        color: black;
-        padding: 10px 20px;
-        border-radius: 20px;
-        text-decoration: none;
-        font-weight: bold;
-      }
-
-      /* HERO */
-
-      .hero {
-        min-height: 650px;
-
-        background: #000;
-        color: white;
-
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-
-        padding: 70px 10%;
-        overflow: hidden;
-      }
-
-      .hero-text {
-        width: 48%;
-      }
-
-      .small-text {
-        color: #aaa;
-        font-size: 14px;
-        letter-spacing: 3px;
-        margin-bottom: 20px;
-      }
-
-      .hero h1 {
-        font-size: 64px;
-        line-height: 1.05;
-        margin-bottom: 20px;
-      }
-
-      .hero h1 span {
-        color: #b7d5ff;
-      }
-
-      .hero p {
-        color: #bbb;
-        font-size: 18px;
-        line-height: 1.7;
-        max-width: 550px;
-        margin-bottom: 30px;
-      }
-
-      .buttons {
-        display: flex;
-        gap: 15px;
-      }
-
-      .btn {
-        padding: 14px 28px;
-        border-radius: 25px;
-        text-decoration: none;
-        font-weight: bold;
-      }
-
-      .primary {
-        background: white;
-        color: black;
-      }
-
-      .secondary {
-        border: 1px solid white;
-        color: white;
-      }
-
-      /* PHONE */
-
-      .phone-area {
-        width: 42%;
-        display: flex;
-        justify-content: center;
-      }
-
-      .phone {
-        width: 260px;
-        height: 530px;
-
-        background: linear-gradient(145deg, #e7e7e7, #888, #d5d5d5);
-
-        border: 7px solid #222;
-        border-radius: 38px;
-
-        position: relative;
-
-        box-shadow:
-          0 0 40px rgba(255, 255, 255, 0.15),
-          0 30px 70px rgba(0, 0, 0, 0.8);
-
-        transform: rotate(-5deg);
-      }
-
-      /* SCREEN */
-
-      .display {
-        position: absolute;
-
-        top: 8px;
-        left: 8px;
-        right: 8px;
-        bottom: 8px;
-
-        border-radius: 30px;
-
-        background:
-          radial-gradient(circle at 70% 30%, #52658a, transparent 25%),
-          radial-gradient(circle at 30% 70%, #1e3a5f, transparent 30%),
-          linear-gradient(150deg, #020617, #172554, #0f172a);
-
-        display: flex;
-        align-items: center;
-        justify-content: center;
-      }
-
-      .display-text {
-        text-align: center;
-      }
-
-      .display-text h2 {
-        font-size: 25px;
-        letter-spacing: 2px;
-      }
-
-      .display-text p {
-        font-size: 11px;
-        color: #aaa;
-        margin-top: 8px;
-      }
-
-      /* CAMERA HOLE */
-
-      .notch {
-        position: absolute;
-
-        top: 14px;
-        left: 50%;
-
-        transform: translateX(-50%);
-
-        width: 12px;
-        height: 12px;
-
-        background: #000;
-        border-radius: 50%;
-        z-index: 2;
-      }
-
-      /* FEATURES */
-
-      .features {
-        padding: 80px 8%;
-        background: white;
-        text-align: center;
-      }
-
-      .features h2 {
-        font-size: 40px;
-        margin-bottom: 50px;
-      }
-
-      .feature-grid {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
         gap: 25px;
       }
 
-      .feature {
-        padding: 30px 20px;
-        background: #f7f7f7;
-        border-radius: 15px;
-
-        transition: 0.3s;
+      nav a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 0.95rem;
       }
 
-      .feature:hover {
-        transform: translateY(-8px);
-        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+      /* Hero */
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 100px 20px 50px;
+        background: radial-gradient(circle at center, #1a1a1a, #000);
       }
 
-      .icon {
-        font-size: 40px;
-        margin-bottom: 15px;
+      .hero h1 {
+        font-size: 5rem;
+        font-weight: 700;
       }
 
-      .feature h3 {
-        margin-bottom: 10px;
-        font-size: 20px;
+      .hero p {
+        font-size: 1.5rem;
+        color: #b3b3b3;
+        margin: 20px 0;
       }
 
-      .feature p {
-        color: #666;
-        line-height: 1.5;
+      .btn-group {
+        margin-top: 20px;
       }
 
-      /* CAMERA SECTION */
+      .btn {
+        padding: 12px 28px;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        margin: 0 10px;
+        font-size: 1rem;
+      }
 
-      .camera-section {
-        min-height: 500px;
+      .primary {
+        background: #0071e3;
+        color: #fff;
+      }
 
+      .secondary {
+        background: transparent;
+        border: 1px solid #fff;
+        color: #fff;
+      }
+
+      .hero img {
+        width: 80%;
+        max-width: 900px;
+        margin-top: 50px;
+      }
+
+      /* Sections */
+      section {
+        padding: 100px 10%;
+      }
+
+      .section-title {
+        text-align: center;
+        font-size: 3rem;
+        margin-bottom: 60px;
+      }
+
+      /* Stats */
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 30px;
+        text-align: center;
+      }
+
+      .stat-card {
         background: #111;
-        color: white;
+        padding: 40px;
+        border-radius: 20px;
+      }
 
+      .stat-card h2 {
+        font-size: 3rem;
+        color: #0071e3;
+      }
+
+      .stat-card p {
+        color: #aaa;
+      }
+
+      /* Feature Rows */
+      .feature {
         display: flex;
         align-items: center;
-        justify-content: space-between;
-
-        padding: 70px 10%;
+        gap: 60px;
+        margin-bottom: 80px;
       }
 
-      .camera-text {
-        width: 45%;
+      .feature:nth-child(even) {
+        flex-direction: row-reverse;
       }
 
-      .camera-text h2 {
-        font-size: 50px;
+      .feature img {
+        width: 50%;
+        border-radius: 20px;
+      }
+
+      .feature-content {
+        flex: 1;
+      }
+
+      .feature-content h3 {
+        font-size: 2.5rem;
         margin-bottom: 20px;
       }
 
-      .camera-text h2 span {
-        color: #9cc4ff;
+      .feature-content p {
+        color: #b3b3b3;
       }
 
-      .camera-text p {
-        color: #aaa;
-        font-size: 17px;
-        line-height: 1.7;
-      }
-
-      .camera-box {
-        width: 400px;
-        height: 300px;
-
-        background: linear-gradient(135deg, #202020, #050505);
-
-        border-radius: 25px;
-
-        display: flex;
-        align-items: center;
-        justify-content: center;
-
-        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
-      }
-
-      .camera-lens {
-        width: 160px;
-        height: 160px;
-
-        border-radius: 50%;
-
-        background: #111;
-        border: 20px solid #444;
-
-        box-shadow:
-          0 0 0 10px #222,
-          inset 0 0 20px #000;
-      }
-
-      /* SPECS */
-
-      .specs {
-        padding: 80px 8%;
-        background: #f5f5f5;
-      }
-
-      .specs h2 {
-        text-align: center;
-        font-size: 40px;
-        margin-bottom: 45px;
-      }
-
+      /* Specs */
       .spec-grid {
-        max-width: 900px;
-        margin: auto;
-
         display: grid;
-        grid-template-columns: 1fr 1fr;
-
-        gap: 15px;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
       }
 
-      .spec {
-        background: white;
-
-        padding: 20px;
-
-        border-radius: 10px;
-
-        display: flex;
-        justify-content: space-between;
+      .spec-card {
+        background: #111;
+        padding: 30px;
+        border-radius: 20px;
       }
 
-      .spec span {
-        color: #777;
+      .spec-card h4 {
+        margin-bottom: 15px;
+        color: #0071e3;
       }
 
-      /* PRICE */
-
-      .price-section {
-        background: white;
-
-        text-align: center;
-
-        padding: 80px 20px;
-      }
-
-      .price-section h2 {
-        font-size: 38px;
-      }
-
-      .price {
-        font-size: 48px;
-        font-weight: bold;
-
-        margin: 20px;
-
-        color: #111;
-      }
-
-      .buy-btn {
-        display: inline-block;
-
-        background: #000;
-        color: white;
-
-        padding: 16px 45px;
-
-        border-radius: 30px;
-
-        text-decoration: none;
-
-        font-size: 18px;
-        font-weight: bold;
-      }
-
-      .buy-btn:hover {
-        background: #333;
-      }
-
-      /* FOOTER */
-
+      /* Footer */
       footer {
-        background: #000;
-        color: #888;
-
+        background: #111;
         text-align: center;
-
-        padding: 25px;
+        padding: 40px;
+        color: #888;
       }
 
-      /* RESPONSIVE */
-
-      @media (max-width: 900px) {
-        .hero {
-          flex-direction: column;
-          text-align: center;
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 3rem;
         }
 
-        .hero-text {
+        .feature {
+          flex-direction: column !important;
+        }
+
+        .feature img {
           width: 100%;
         }
 
-        .buttons {
-          justify-content: center;
-        }
-
-        .phone-area {
-          width: 100%;
-          margin-top: 50px;
-        }
-
-        .feature-grid {
-          grid-template-columns: 1fr 1fr;
-        }
-
-        .camera-section {
-          flex-direction: column;
-          text-align: center;
-          gap: 40px;
-        }
-
-        .camera-text {
-          width: 100%;
-        }
-      }
-
-      @media (max-width: 600px) {
         nav ul {
           display: none;
-        }
-
-        .hero h1 {
-          font-size: 43px;
-        }
-
-        .feature-grid,
-        .spec-grid {
-          grid-template-columns: 1fr;
-        }
-
-        .camera-box {
-          width: 300px;
         }
       }
     </style>
   </head>
-
   <body>
-    <!-- NAVIGATION -->
-
+    <!-- Navbar -->
     <nav>
-      <div class="logo">SAMSUNG</div>
-
+      <div class="logo"> MacBook Pro</div>
       <ul>
-        <li><a href="#">Home</a></li>
+        <li><a href="#performance">Performance</a></li>
         <li><a href="#features">Features</a></li>
-        <li><a href="#camera">Camera</a></li>
         <li><a href="#specs">Specs</a></li>
       </ul>
-
-      <a href="#buy" class="buy-nav"> Buy Now </a>
     </nav>
 
-    <!-- HERO -->
-
+    <!-- Hero -->
     <section class="hero">
-      <div class="hero-text">
-        <div class="small-text">GALAXY A35 5G</div>
+      <h1>MacBook Pro</h1>
+      <p>Mind-blowing. Head-turning.</p>
 
-        <h1>
-          Awesome.<br />
-          <span>Just like that.</span>
-        </h1>
-
-        <p>
-          Experience a stunning display, powerful performance and an incredible
-          camera experience with the Samsung Galaxy A35 5G.
-        </p>
-
-        <div class="buttons">
-          <a href="#buy" class="btn primary"> Buy Now </a>
-
-          <a href="#specs" class="btn secondary"> Explore </a>
-        </div>
+      <div class="btn-group">
+        <button class="btn primary">Buy</button>
+        <button class="btn secondary">Learn More</button>
       </div>
 
-      <!-- PHONE -->
+      <img
+        src="https://images.unsplash.com/photo-1517336714739-489689fd1ca8?w=1200"
+        alt="MacBook"
+      />
+    </section>
 
-      <div class="phone-area">
-        <div class="phone">
-          <div class="display">
-            <div class="notch"></div>
+    <!-- Performance -->
+    <section id="performance">
+      <h2 class="section-title">Supercharged by M4</h2>
 
-            <div class="display-text">
-              <h2>GALAXY A35</h2>
+      <div class="stats">
+        <div class="stat-card">
+          <h2>3x</h2>
+          <p>Faster Performance</p>
+        </div>
 
-              <p>5G</p>
-            </div>
-          </div>
+        <div class="stat-card">
+          <h2>24hr</h2>
+          <p>Battery Life</p>
+        </div>
+
+        <div class="stat-card">
+          <h2>36GB</h2>
+          <p>Unified Memory</p>
+        </div>
+
+        <div class="stat-card">
+          <h2>8TB</h2>
+          <p>SSD Storage</p>
         </div>
       </div>
     </section>
 
-    <!-- FEATURES -->
+    <!-- Features -->
+    <section id="features">
+      <h2 class="section-title">Why You'll Love It</h2>
 
-    <section class="features" id="features">
-      <h2>Powerful in Every Way</h2>
+      <div class="feature">
+        <img
+          src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1200"
+          alt="Display"
+        />
 
-      <div class="feature-grid">
-        <div class="feature">
-          <div class="icon">📱</div>
-
-          <h3>Super AMOLED</h3>
-
-          <p>Enjoy bright and immersive visuals on the large AMOLED display.</p>
+        <div class="feature-content">
+          <h3>Liquid Retina XDR Display</h3>
+          <p>
+            Experience vibrant colors, incredible brightness, and stunning
+            contrast for creative work and entertainment.
+          </p>
         </div>
+      </div>
 
-        <div class="feature">
-          <div class="icon">📸</div>
+      <div class="feature">
+        <img
+          src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=1200"
+          alt="Performance"
+        />
 
-          <h3>Awesome Camera</h3>
-
-          <p>Capture detailed photos and stunning moments wherever you go.</p>
+        <div class="feature-content">
+          <h3>Desktop-Class Performance</h3>
+          <p>
+            Edit videos, train AI models, build applications, and multitask
+            effortlessly.
+          </p>
         </div>
+      </div>
 
-        <div class="feature">
-          <div class="icon">⚡</div>
+      <div class="feature">
+        <img
+          src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200"
+          alt="Battery"
+        />
 
-          <h3>Fast Performance</h3>
-
-          <p>Smooth multitasking and gaming powered by a capable processor.</p>
-        </div>
-
-        <div class="feature">
-          <div class="icon">🔋</div>
-
-          <h3>Long Battery</h3>
-
-          <p>Stay connected throughout your day with a powerful battery.</p>
+        <div class="feature-content">
+          <h3>All-Day Battery Life</h3>
+          <p>
+            Work, create, and stream longer with incredible efficiency and
+            industry-leading battery performance.
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- CAMERA -->
-
-    <section class="camera-section" id="camera">
-      <div class="camera-text">
-        <h2>
-          Capture<br />
-          <span>every moment.</span>
-        </h2>
-
-        <p>
-          From everyday snapshots to beautiful night shots, the Galaxy A35
-          camera system is designed to help you capture more.
-        </p>
-      </div>
-
-      <div class="camera-box">
-        <div class="camera-lens"></div>
-      </div>
-    </section>
-
-    <!-- SPECS -->
-
-    <section class="specs" id="specs">
-      <h2>Galaxy A35 5G Specifications</h2>
+    <!-- Specifications -->
+    <section id="specs">
+      <h2 class="section-title">Technical Specifications</h2>
 
       <div class="spec-grid">
-        <div class="spec">
-          <span>Display</span>
-          <strong>6.6" Super AMOLED</strong>
+        <div class="spec-card">
+          <h4>Processor</h4>
+          <p>Apple M4 Pro Chip</p>
         </div>
 
-        <div class="spec">
-          <span>Refresh Rate</span>
-          <strong>120 Hz</strong>
+        <div class="spec-card">
+          <h4>Memory</h4>
+          <p>18GB – 36GB Unified Memory</p>
         </div>
 
-        <div class="spec">
-          <span>Rear Camera</span>
-          <strong>50 MP + 8 MP + 5 MP</strong>
+        <div class="spec-card">
+          <h4>Storage</h4>
+          <p>512GB – 8TB SSD</p>
         </div>
 
-        <div class="spec">
-          <span>Front Camera</span>
-          <strong>13 MP</strong>
+        <div class="spec-card">
+          <h4>Display</h4>
+          <p>14-inch Liquid Retina XDR</p>
         </div>
 
-        <div class="spec">
-          <span>Processor</span>
-          <strong>Exynos 1380</strong>
+        <div class="spec-card">
+          <h4>Battery</h4>
+          <p>Up to 24 Hours</p>
         </div>
 
-        <div class="spec">
-          <span>RAM</span>
-          <strong>8 GB</strong>
-        </div>
-
-        <div class="spec">
-          <span>Storage</span>
-          <strong>128 / 256 GB</strong>
-        </div>
-
-        <div class="spec">
-          <span>Network</span>
-          <strong>5G</strong>
-        </div>
-
-        <div class="spec">
-          <span>Battery</span>
-          <strong>5000 mAh</strong>
-        </div>
-
-        <div class="spec">
-          <span>OS</span>
-          <strong>Android</strong>
+        <div class="spec-card">
+          <h4>Connectivity</h4>
+          <p>Wi-Fi 6E, Bluetooth 5.3</p>
         </div>
       </div>
     </section>
 
-    <!-- PRICE -->
-
-    <section class="price-section" id="buy">
-      <h2>Samsung Galaxy A35 5G</h2>
-
-      <p>Premium design. Powerful performance.</p>
-
-      <div class="price">₹27,999</div>
-
-      <a href="#" class="buy-btn"> Buy Now → </a>
-    </section>
-
-    <!-- FOOTER -->
-
-    <footer>© 2026 Samsung Galaxy A35 5G</footer>
+    <!-- Footer -->
+    <footer>
+      <p>© 2026 Apple Inc. All rights reserved.</p>
+      <p>MacBook Pro • Privacy • Terms • Support</p>
+    </footer>
   </body>
 </html>
